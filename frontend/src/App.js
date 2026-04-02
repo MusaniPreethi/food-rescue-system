@@ -1,0 +1,25 @@
+import logo from './logo.svg';
+import './styles.css';
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import './App.css';
+import Login from './pages/Login';
+import Register from './pages/Register';
+import HostelDashboard from './pages/HostelDashboard';
+import Volunteer from './pages/Volunteer';
+
+function App() {
+  return (
+<Router>
+
+<Routes>
+
+ <Route path="/" element={<Login/>}/>
+ <Route path="/register" element={<Register/>}></Route>
+ <Route path="/hostel" element={<HostelDashboard/>}></Route>
+ <Route path="/volunteer" element={<Volunteer/>}></Route>
+ </Routes>
+ </Router>
+  )
+}
+
+export default App;
